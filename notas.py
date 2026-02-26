@@ -5,4 +5,20 @@ estudiantes = [
     {"Nombre": "Fabio", "Notas":[3.6, 4.2, 3.5]}
 ]
 print("---Datos cargados---")
-print(f"Total de estudiantes:" {len(estudiantes)})
+print(f"Total de estudiantes: {len(estudiantes)}")
+
+def reporte(estudiantes):
+    print("---Reporte Fianl---")
+    for est in  estudiantes:
+        suma = sum(est["Notas"])
+        prom = suma / len(est["Notas"])
+
+        if prom >= 3.0:
+            estado = "Aprobado"
+        else:
+            estado = "Reprobado"
+        
+        print(f"Estudiante:{est["Nombre"]} su estado:{estado}")
+
+
+reporte(estudiantes)
